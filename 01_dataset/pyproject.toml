@@ -1,0 +1,20 @@
+[project]
+name = "balanced-ultrafeedback"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "datasets>=3",
+    "transformers>=4.45,<5",
+    "huggingface-hub",
+    "numpy",
+    "pandas",
+    "pyarrow",
+    "matplotlib",
+    "scikit-learn",
+    "scipy",
+    "jinja2>=3.1.6",
+    "sparse-dot-topn>=1.2.0",
+]
+
+[tool.ruff]
+line-length = 100

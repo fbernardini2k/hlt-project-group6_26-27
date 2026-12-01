@@ -1,0 +1,9 @@
+# Same versions as the official Kaggle runs. torch is not pinned: install it first, for the machine.
+transformers==5.21.0
+peft==0.21.2
+trl==1.16.0
+datasets==5.1.0
+accelerate==1.15.0
+pyyaml
+jinja2        # chat template (analyze_lengths.py)
+matplotlib    # plot_runs.py

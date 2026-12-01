@@ -1,0 +1,13 @@
+
+# Reward Model
+model_name: "Skywork/Skywork-Reward-V2-Llama-3.2-3B"
+
+# Input
+input_file: "/kaggle/input/datasets/marcobarberio/adapter/data_/sample_run16.json"
+
+# Output
+output_json: "/kaggle/working/rewards_run16.json"
+output_stats: "/kaggle/working/reward_stats_run16.json"
+# Inference parameters
+max_length: 4096
+batch_size: 16
